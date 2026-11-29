@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<!--
+  Snooze Licensing, Inc. — company website (Vercel-ready rebuild).
+  Rebuilt Nov 12, 2026 from the approved content. Note: the original
+  index.html was found locally in this same directory (dated Nov 11,
+  13,398 bytes — the same size as the iMac file) and used as the base,
+  so this is a recovery plus one update, not a from-scratch rewrite.
+  Update: Nancy Olson (R&D Writer, joined Nov 11) added to the team —
+  the original listed 7 people, before she joined.
+  Pending verification against the iMac original when the iMac is back.
+  Verified Nov 28, 2026 against the iMac original (13,398 bytes) — matches except the documented updates in this file.
+  Locked: logo is black line-art from Scott's vintage GE Telechron photo,
+  button blank, no word "Snooze" on it. Snooze 2.0 mark (logo #4,
+  split-disc brushed titanium) is described in words only; the
+  chrome-capsule image is announcement art, not the product logo.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snooze Licensing, Inc. — Nine more minutes.</title>
+<meta name="description" content="Snooze Licensing, Inc. licenses the word 'snooze' to the companies that make your alarms. Nine more minutes.">
+<style>
+  :root{
+    --navy:#16233F; --gold:#C0A062; --cream:#FDF6E3; --coral:#E05040; --teal:#006261;
+    --ink:#1d2b4a; --muted:#5a6478;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink);line-height:1.6}
+  a{color:var(--teal)}
+  h1,h2,h3{font-family:Georgia,serif;color:var(--navy);line-height:1.2;margin:0 0 .5rem}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;background:var(--navy);color:var(--cream)}
+  nav .wrap{display:flex;align-items:center;gap:18px;padding:10px 20px}
+  nav .brand{font-size:1.15rem;letter-spacing:.14em;font-weight:bold;color:var(--cream);text-decoration:none;white-space:nowrap}
+  nav .brand span{color:var(--gold)}
+  nav .links{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
+  nav .links a{color:var(--cream);text-decoration:none;font-size:.92rem;opacity:.92}
+  nav .links a:hover{color:var(--gold)}
+  /* hero */
+  header.hero{text-align:center;padding:56px 20px 40px;background:var(--cream)}
+  header.hero img.logo{width:min(300px,72vw);height:auto;display:block;margin:0 auto 8px}
+  header.hero .slogan{font-size:clamp(1.6rem,4.5vw,2.6rem);color:var(--teal);font-style:italic;margin:.2rem 0 .8rem}
+  header.hero p.lede{max-width:620px;margin:0 auto;font-size:1.12rem;color:var(--ink)}
+  header.hero .cta{margin-top:22px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:11px 22px;border-radius:999px;text-decoration:none;font-weight:bold;font-size:1rem}
+  .btn-teal{background:var(--teal);color:#fff}
+  .btn-outline{border:2px solid var(--navy);color:var(--navy);background:transparent}
+  /* sections */
+  section{padding:52px 0}
+  section h2{font-size:clamp(1.5rem,3.5vw,2.1rem)}
+  section h2 .rule{display:block;width:64px;height:4px;background:var(--gold);margin-top:10px;border-radius:2px}
+  section .kicker{color:var(--coral);letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;font-weight:bold}
+  section p{max-width:680px}
+  .band{background:#fff;border-top:1px solid #eadfc3;border-bottom:1px solid #eadfc3}
+  /* story */
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  .factbox{background:var(--navy);color:var(--cream);border-radius:14px;padding:22px 24px}
+  .factbox h3{color:var(--gold);margin-top:0}
+  .factbox p{color:var(--cream);margin:.4rem 0}
+  .factbox .big{font-size:2.2rem;color:var(--gold);font-weight:bold;line-height:1}
+  /* licensing */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+  .step{background:#fff;border:1px solid #eadfc3;border-radius:14px;padding:20px}
+  .step .n{font-size:1.6rem;color:var(--teal);font-weight:bold}
+  .step h3{margin:.3rem 0}
+  .step p{margin:.2rem 0;color:var(--muted)}
+  /* 2.0 */
+  section.two{background:var(--navy);color:var(--cream)}
+  section.two h2,section.two h3{color:#fff}
+  section.two p{color:#dfe5ef}
+  section.two .kicker{color:var(--gold)}
+  .two-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center;margin-top:10px}
+  .two-grid img{width:100%;height:auto;border-radius:14px;display:block}
+  .two-grid figcaption{font-size:.85rem;color:#9fb0c9;margin-top:8px}
+  .tagline{font-size:clamp(1.3rem,3vw,1.8rem);color:var(--gold);font-style:italic;margin:.6rem 0}
+  .features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+  .feature{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:14px 16px}
+  .feature h3{margin:0 0 2px;font-size:1.05rem}
+  .feature p{margin:0;font-size:.95rem;color:#dfe5ef}
+  .launch{margin-top:18px;background:rgba(0,98,97,.45);border:1px solid var(--teal);border-radius:12px;padding:14px 16px}
+  .launch strong{color:var(--gold)}
+  /* what if */
+  .whatif{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+  .wi{background:#fff;border:1px solid #eadfc3;border-radius:14px;padding:22px;text-align:center}
+  .wi svg{width:64px;height:64px;stroke:var(--teal);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+  .wi h3{margin:.6rem 0 .2rem}
+  .wi p{margin:0;color:var(--muted);font-style:italic}
+  /* team */
+  .team{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+  .member{background:#fff;border:1px solid #eadfc3;border-radius:14px;padding:18px 20px}
+  .member h3{margin:0;font-size:1.1rem}
+  .member .role{color:var(--teal);font-weight:bold;font-size:.92rem}
+  .member p{margin:.3rem 0 0;color:var(--muted);font-size:.95rem}
+  /* footer */
+  footer{background:var(--navy);color:var(--cream);padding:36px 0 28px;text-align:center}
+  footer a{color:var(--gold)}
+  footer .fine{color:#9fb0c9;font-size:.88rem;margin-top:10px}
+  footer .slogan{color:var(--gold);font-style:italic;font-size:1.15rem}
+  @media (max-width:760px){
+    .story-grid,.two-grid{grid-template-columns:1fr}
+    .steps,.whatif,.team{grid-template-columns:1fr}
+    .features{grid-template-columns:1fr}
+    nav .links{display:none}
+    section{padding:38px 0}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">SNOOZE <span>LICENSING, INC</span></a>
+    <div class="links">
+      <a href="#story">Our Story</a>
+      <a href="#licensing">Licensing</a>
+      <a href="#snooze2">Snooze 2.0</a>
+      <a href="#whatif">What If</a>
+      <a href="#team">Team</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <img class="logo" src="logo.png" alt="Snooze Licensing, Inc. — black line-art Telechron clock">
+    <p class="slogan">Nine more minutes.</p>
+    <p class="lede">We license the word &ldquo;snooze&rdquo; to the companies that make your alarms &mdash; so the best nine minutes of the day belong to everyone.</p>
+    <div class="cta">
+      <a class="btn btn-teal" href="#licensing">License &ldquo;snooze&rdquo;</a>
+      <a class="btn btn-outline" href="#snooze2">Meet Snooze 2.0</a>
+    </div>
+  </div>
+</header>
+
+<section id="story">
+  <div class="wrap">
+    <p class="kicker">Our story</p>
+    <h2>It started with nine minutes.<span class="rule"></span></h2>
+    <div class="story-grid">
+      <div>
+        <p>In <strong>1956</strong>, General Electric and Telechron introduced the <strong>&ldquo;Snooz-Alarm&rdquo; Model 7H241</strong> &mdash; the first alarm clock with a snooze button. One press, and the alarm would wait and ring again.</p>
+        <p>It waited <strong>nine minutes</strong>. Not ten. The clock&rsquo;s gears simply couldn&rsquo;t land on exactly ten &mdash; nine was the closest the mechanism could manage. Seventy years later, nine minutes is still the standard, and still the best part of the morning.</p>
+        <p>Our founder owns an original Telechron. The clock in our logo is drawn from it, line for line. Around here, nine more minutes is family lore as much as it is history.</p>
+      </div>
+      <div class="factbox">
+        <p class="big">1956</p>
+        <h3>The first snooze button</h3>
+        <p>GE-Telechron &ldquo;Snooz-Alarm&rdquo; Model 7H241.</p>
+        <p class="big" style="margin-top:16px">9</p>
+        <h3>Minutes, not ten</h3>
+        <p>The gears couldn&rsquo;t land on exactly ten &mdash; so nine it was, and nine it stayed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="licensing" class="band">
+  <div class="wrap">
+    <p class="kicker">Licensing</p>
+    <h2>Put &ldquo;snooze&rdquo; on your alarm.<span class="rule"></span></h2>
+    <p>If you make alarms &mdash; clocks, phones, cars, appliances, anything that wakes people up &mdash; you can license the word &ldquo;snooze&rdquo; from us. One word, seventy years of mornings behind it.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="n">1</div>
+        <h3>Tell us what you&rsquo;re building</h3>
+        <p>What wakes people up, and how the snooze should feel on it.</p>
+      </div>
+      <div class="step">
+        <div class="n">2</div>
+        <h3>Pick a license</h3>
+        <p>We&rsquo;ll find the fit for your product and your volumes.</p>
+      </div>
+      <div class="step">
+        <div class="n">3</div>
+        <h3>Ship it with &ldquo;snooze&rdquo;</h3>
+        <p>Your customers get the nine minutes they already love.</p>
+      </div>
+    </div>
+    <p style="margin-top:20px">Interested? Write to us at <a href="mailto:Scott.sigrist+Snooze@gmail.com">Scott.sigrist+Snooze@gmail.com</a>.</p>
+  </div>
+</section>
+
+<section id="snooze2" class="two">
+  <div class="wrap">
+    <p class="kicker">Snooze 2.0</p>
+    <h2>The snooze button, grown up.<span class="rule"></span></h2>
+    <p class="tagline">Big things deserve to Snooze.</p>
+    <div class="two-grid">
+      <div>
+        <p>Snooze breaks out of the alarm clock. With <strong>Snooze 2.0</strong>, any device can be snoozed &mdash; and controlled from all your devices.</p>
+        <div class="features">
+          <div class="feature"><h3>Adaptive Nine</h3><p>Nine minutes that adapt to your morning.</p></div>
+          <div class="feature"><h3>DreamGuard</h3><p>Protects the last stretch of sleep.</p></div>
+          <div class="feature"><h3>Guilt-Free Mode</h3><p>Snooze without the guilt.</p></div>
+          <div class="feature"><h3>Time Dilation Dial</h3><p>Stretch the morning, your way.</p></div>
+        </div>
+        <div class="launch">
+          <strong>Launching Thursday, November 19, 2026</strong><br>
+          Old Billingsgate, London. Snooze 2.0 wears a new mark: a split-disc in brushed titanium.
+        </div>
+      </div>
+      <figure style="margin:0">
+        <img src="snooze-2-announcement.webp" alt="Snooze 2.0 announcement art — a chrome capsule with a glowing clock">
+        <figcaption>Snooze 2.0 announcement art.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="whatif">
+  <div class="wrap">
+    <p class="kicker">What if</p>
+    <h2>What if everything could snooze&hellip;<span class="rule"></span></h2>
+    <p>Our teaser series asks the question everywhere. A few of the answers so far:</p>
+    <div class="whatif">
+      <div class="wi">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="22" width="44" height="28" rx="4"/><path d="M18 22v-6a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v6"/><path d="M22 30h6M36 30h6M22 38h20"/></svg>
+        <h3>Toaster</h3>
+        <p>&ldquo;What if everything could snooze&hellip;&rdquo;</p>
+      </div>
+      <div class="wi">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="14" width="48" height="32" rx="4"/><path d="M24 54h16M32 46v8"/><path d="M18 26l8 8M46 26l-8 8"/></svg>
+        <h3>Television</h3>
+        <p>&ldquo;What if the film could wait nine more minutes?&rdquo;</p>
+      </div>
+      <div class="wi">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 40l4-12a4 4 0 0 1 3.8-2.6h18.4c1.7 0 3.2.9 3.8 2.4L44 40"/><rect x="8" y="38" width="48" height="10" rx="3"/><circle cx="20" cy="50" r="4"/><circle cx="44" cy="50" r="4"/></svg>
+        <h3>Car</h3>
+        <p>&ldquo;What if even this could snooze?&rdquo;</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="team" class="band">
+  <div class="wrap">
+    <p class="kicker">The team</p>
+    <h2>The people behind the nine minutes.<span class="rule"></span></h2>
+    <div class="team">
+      <div class="member"><h3>Scott Sigrist</h3><div class="role">Founder</div><p>Owns the original Telechron. Sets the nine minutes.</p></div>
+      <div class="member"><h3>Edna Garrett</h3><div class="role">VP Operations &mdash; &ldquo;Mrs. Garrett&rdquo;</div><p>Keeps the shop running and the mornings gentle.</p></div>
+      <div class="member"><h3>Blair Warner</h3><div class="role">Actuary</div><p>Counts the minutes so you don&rsquo;t have to.</p></div>
+      <div class="member"><h3>Natalie Green</h3><div class="role">Photographer</div><p>Shoots the story in medium format.</p></div>
+      <div class="member"><h3>Jo Polniaczek</h3><div class="role">Private Investigator</div><p>Finds the facts, from public sources only.</p></div>
+      <div class="member"><h3>Tootie Ramsey</h3><div class="role">Graphic Artist</div><p>Draws the future of snooze.</p></div>
+      <div class="member"><h3>Beverly Ann Stickle</h3><div class="role">Marketing Director</div><p>Tells the world it&rsquo;s time for nine more minutes.</p></div>
+      <div class="member"><h3>Nancy Olson</h3><div class="role">R&amp;D Writer</div><p>Writes our research and development.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <p class="slogan">Nine more minutes.</p>
+    <p>
+      <a href="https://www.instagram.com/snoozelicensinginc/" target="_blank" rel="noopener">Instagram @snoozelicensinginc</a>
+      &nbsp;&middot;&nbsp;
+      <a href="mailto:Scott.sigrist+Snooze@gmail.com">Scott.sigrist+Snooze@gmail.com</a>
+    </p>
+    <p class="fine">&copy; 2026 Snooze Licensing, Inc. All rights reserved. &ldquo;Snooze&rdquo; and the nine-minute snooze are the heart of everything we do.</p>
+  </div>
+</footer>
+
+</body>
+</html>
