@@ -99,10 +99,49 @@
   footer a{color:var(--gold)}
   footer .fine{color:#9fb0c9;font-size:.88rem;margin-top:10px}
   footer .slogan{color:var(--gold);font-style:italic;font-size:1.15rem}
+  /* subscriptions */
+  section.subs{background:#fff;border-top:1px solid #eadfc3;border-bottom:1px solid #eadfc3}
+  .toggle{display:inline-flex;border:2px solid var(--navy);border-radius:999px;overflow:hidden;margin:18px 0 6px}
+  .toggle button{border:0;background:transparent;padding:9px 22px;font-family:Georgia,serif;font-size:1rem;color:var(--navy);cursor:pointer}
+  .toggle button.active{background:var(--navy);color:var(--cream)}
+  .toggle-note{font-size:.9rem;color:var(--muted);margin:.2rem 0 20px}
+  .tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:8px}
+  .tier{background:var(--cream);border:1px solid #eadfc3;border-radius:14px;padding:20px;display:flex;flex-direction:column}
+  .tier.featured{background:var(--navy);color:var(--cream);border-color:var(--navy)}
+  .tier.featured h3,.tier.featured .price{color:#fff}
+  .tier.featured p,.tier.featured li{color:#dfe5ef}
+  .tier.featured .price small{color:#9fb0c9}
+  .tier h3{margin:0;font-size:1.15rem}
+  .tier .price{font-size:1.5rem;color:var(--teal);font-weight:bold;margin:.3rem 0}
+  .tier .price small{font-size:.85rem;font-weight:normal;color:var(--muted)}
+  .tier ul{margin:.4rem 0 14px;padding-left:18px;font-size:.95rem}
+  .tier li{margin:.3rem 0}
+  .tier .btn{margin-top:auto;text-align:center;cursor:pointer;border:0;font-family:Georgia,serif;width:100%}
+  .pps{margin-top:28px;background:var(--navy);color:var(--cream);border-radius:14px;padding:22px 24px}
+  .pps h3{color:var(--gold);margin-top:0}
+  .pps p{color:var(--cream)}
+  .pps table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+  .pps th,.pps td{border:1px solid rgba(255,255,255,.25);padding:8px 10px;text-align:left}
+  .pps th{color:var(--gold)}
+  .fineprint{font-size:.85rem;color:var(--muted);margin-top:18px}
+  .optout-link{margin-top:20px}
+  .form-card{background:#fff;border:1px solid #eadfc3;border-radius:14px;padding:22px 24px;margin-top:22px}
+  .form-card h3{margin-top:0}
+  .form-card label{display:block;font-size:.95rem;font-weight:bold;margin:12px 0 4px}
+  .form-card input,.form-card select{width:100%;padding:10px;border:1px solid #c9b98a;border-radius:8px;font-family:Georgia,serif;font-size:1rem;background:#fff}
+  .form-card .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .form-card .btn{cursor:pointer;border:0;font-family:Georgia,serif}
+  .form-msg{margin-top:12px;font-size:.95rem}
+  .form-msg.error{color:var(--coral)}
+  .form-msg.ok{color:var(--teal)}
+  .contract{border:1px solid var(--gold);border-radius:12px;padding:18px 20px;background:var(--cream);margin-top:14px}
+  .contract p{margin:.5rem 0}
+  .hidden{display:none}
   @media (max-width:760px){
     .story-grid,.two-grid{grid-template-columns:1fr}
-    .steps,.whatif,.team{grid-template-columns:1fr}
+    .steps,.whatif,.team,.tiers{grid-template-columns:1fr}
     .features{grid-template-columns:1fr}
+    .form-card .row{grid-template-columns:1fr}
     nav .links{display:none}
     section{padding:38px 0}
   }
@@ -117,6 +156,7 @@
       <a href="#story">Our Story</a>
       <a href="#licensing">Licensing</a>
       <a href="#snooze2">Snooze 2.0</a>
+      <a href="#subscriptions">Subscriptions</a>
       <a href="#whatif">What If</a>
       <a href="#team">Team</a>
       <a href="#contact">Contact</a>
@@ -211,6 +251,164 @@
   </div>
 </section>
 
+<section id="subscriptions" class="subs">
+  <div class="wrap">
+    <p class="kicker">Subscriptions</p>
+    <h2>Snooze, by subscription.<span class="rule"></span></h2>
+    <p>Beginning January 2027, every snooze button is licensed through a Snooze Licensing subscription. Choose the plan that fits your mornings. When the service launches, you will be notified through your snooze button &mdash; in whatever device or app you use.</p>
+
+    <div class="toggle" role="group" aria-label="Billing period">
+      <button type="button" id="bill-monthly" class="active" aria-pressed="true">Monthly</button>
+      <button type="button" id="bill-yearly" aria-pressed="false">Yearly</button>
+    </div>
+    <p class="toggle-note">Yearly is billed annually for your convenience. The annual rate is twelve monthly payments &mdash; there is no yearly discount.</p>
+
+    <div class="tiers">
+      <div class="tier">
+        <h3>Basic</h3>
+        <p class="price"><span class="price-amount" data-monthly="$0" data-yearly="$0">$0</span> <small class="price-period">free</small></p>
+        <ul>
+          <li>2 devices per month.</li>
+          <li>You designate your devices at enrollment. Devices may be changed once per calendar year, during the January change window.</li>
+          <li>1 snooze button per device. Each app with a snooze button counts as a separate button &mdash; a phone with two alarm apps uses two slots.</li>
+          <li>Personal use only, for one person. Devices may not be shared.</li>
+          <li>A device bought in March is not covered until the next January change window. Every press on it until then is billed at the Pay-Per-Snooze rate.</li>
+        </ul>
+        <button type="button" class="btn btn-outline" data-plan="Basic">Enroll free</button>
+      </div>
+      <div class="tier">
+        <h3>Plus</h3>
+        <p class="price"><span class="price-amount" data-monthly="$5.99" data-yearly="$71.88">$5.99</span> <small class="price-period">per month</small></p>
+        <ul>
+          <li>Up to 5 devices per month.</li>
+          <li>Devices may be changed once per quarter.</li>
+          <li>Up to 2 snooze buttons per device.</li>
+          <li>For up to 2 people at the same household address.</li>
+          <li>Two years of Plus: $143.76.</li>
+        </ul>
+        <button type="button" class="btn btn-teal" data-plan="Plus">Subscribe</button>
+      </div>
+      <div class="tier">
+        <h3>Pro</h3>
+        <p class="price"><span class="price-amount" data-monthly="$12.99" data-yearly="$155.88">$12.99</span> <small class="price-period">per month</small></p>
+        <ul>
+          <li>Up to 10 devices per month.</li>
+          <li>Devices may be changed once per month.</li>
+          <li>Up to 3 snooze buttons per device.</li>
+          <li>For up to 4 people at the same household address.</li>
+          <li>Two years of Pro: $311.76.</li>
+        </ul>
+        <button type="button" class="btn btn-teal" data-plan="Pro">Subscribe</button>
+      </div>
+      <div class="tier featured">
+        <h3>Business</h3>
+        <p class="price"><span class="price-amount" data-monthly="$29.99" data-yearly="$359.88">$29.99</span> <small class="price-period">per month, per location</small></p>
+        <ul>
+          <li>Covers company-owned snooze buttons on one premises. Up to 10 buttons included; $1.99/month per additional button.</li>
+          <li>Buttons are registered to the business. Changes require 30 days&rsquo; written notice.</li>
+          <li>A premises certificate is issued for display in a public-facing window. This plan does not cover individuals, patrons, or their personal devices.</li>
+          <li>Snooze Licensing, Inc. reserves the right to inspect the premises.</li>
+          <li>Two years of Business: $719.76.</li>
+        </ul>
+        <button type="button" class="btn btn-teal" data-plan="Business">Subscribe</button>
+      </div>
+    </div>
+
+    <div class="pps">
+      <h3>Pay-Per-Snooze</h3>
+      <p>A snooze press on any button not covered by an active plan is billed at <strong>$2.99 per press</strong> (Pay-Per-Snooze), plus a <strong>$4.99 per device per month</strong> Unregistered Device Monitoring fee for any device detected pressing snooze without coverage. Billed monthly in arrears. If you do not subscribe and do not file an opt-out, you are unregistered by default &mdash; any press is billed.</p>
+      <table>
+        <thead>
+          <tr><th></th><th>One year</th><th>Two years</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Billed &mdash; one phone, one press each weekday morning (260 presses)</td><td>$837.28</td><td>$1,674.56</td></tr>
+          <tr><td>Subscribed to Plus</td><td>$71.88</td><td>$143.76</td></tr>
+        </tbody>
+      </table>
+      <p>Being billed costs nearly 12&times; more than two years of Plus &mdash; for a single button. The average person has about six snooze buttons across their devices and apps.</p>
+    </div>
+
+    <p class="fineprint">Exceeding your plan&rsquo;s device limit suspends snooze on all devices until the start of the next billing cycle. A device change outside your plan&rsquo;s change window carries a $4.99 administrative fee per change. Subscriptions are non-transferable. Devices must be designated by the account holder and may not be shared across households or business locations. Opt-outs are per device and per app, renewable annually. Snooze Licensing, Inc. may update these terms at any time.</p>
+
+    <p class="optout-link"><a href="#optout-form-card" id="optout-open">Prefer not to subscribe? File an opt-out.</a></p>
+
+    <div id="optout-form-card" class="form-card hidden">
+      <h3>File an opt-out</h3>
+      <p>One filing per device <strong>and</strong> per app &mdash; a phone with two alarm apps needs two opt-out filings.</p>
+      <form id="optout-form" novalidate>
+        <label for="oo-type">Device type</label>
+        <select id="oo-type" required>
+          <option value="">Select a device type</option>
+          <option>Phone</option>
+          <option>Tablet</option>
+          <option>Watch</option>
+          <option>Smart speaker</option>
+          <option>Car</option>
+          <option>Appliance</option>
+          <option>Other</option>
+        </select>
+        <label for="oo-name">Device name</label>
+        <input id="oo-name" type="text" required placeholder="As it appears on the device" autocomplete="off">
+        <label for="oo-brand">Brand</label>
+        <input id="oo-brand" type="text" required autocomplete="off">
+        <label for="oo-app">App name, if applicable</label>
+        <input id="oo-app" type="text" placeholder="For example: Apple Clock, Google Clock, Spotify" autocomplete="off">
+        <p style="margin-top:14px"><button type="submit" class="btn btn-teal">Continue to the Opt-Out Contract</button></p>
+        <p class="form-msg" id="optout-msg" role="status"></p>
+      </form>
+
+      <div id="optout-contract" class="contract hidden">
+        <h3>Opt-Out Contract</h3>
+        <p>I am opting out of Snooze Licensing coverage for the device and app listed above. I will not press the snooze button on this device and app.</p>
+        <p>If I do press it, I agree to be charged the Pay-Per-Snooze rate of $2.99 per press, plus the $4.99 per device per month monitoring fee.</p>
+        <p>I consent to Snooze Licensing tracking my device data to verify that I am not using the button, including device telemetry and usage logs.</p>
+        <p>This opt-out must be renewed every year. Revoking it requires 30 days&rsquo; written notice. Snooze Licensing, Inc. may audit compliance at any time.</p>
+        <p><button type="button" class="btn btn-teal" id="optout-agree">I agree &mdash; file my opt-out</button></p>
+        <p class="form-msg" id="optout-contract-msg" role="status"></p>
+      </div>
+
+      <div id="optout-done" class="hidden">
+        <p>Your opt-out has been filed. It covers only the device and app listed above. Any other snooze button still needs its own filing or a subscription.</p>
+      </div>
+    </div>
+
+    <div id="enroll-card" class="form-card">
+      <h3>Enroll</h3>
+      <p id="plan-summary">No plan selected &mdash; choose a plan above.</p>
+      <form id="enroll-form" novalidate>
+        <div class="row">
+          <div>
+            <label for="en-name">Full name</label>
+            <input id="en-name" type="text" required autocomplete="name">
+          </div>
+          <div>
+            <label for="en-email">Email address</label>
+            <input id="en-email" type="email" required autocomplete="email">
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="en-phone">Phone</label>
+            <input id="en-phone" type="tel" required autocomplete="tel">
+          </div>
+          <div>
+            <label for="en-title">Title</label>
+            <input id="en-title" type="text" required autocomplete="organization-title">
+          </div>
+        </div>
+        <label for="en-company">Company <span id="company-req" class="hidden">(required for Business)</span></label>
+        <input id="en-company" type="text" autocomplete="organization">
+        <p style="margin-top:14px"><button type="submit" class="btn btn-teal">Complete your enrollment</button></p>
+        <p class="form-msg" id="enroll-msg" role="status"></p>
+      </form>
+      <div id="enroll-done" class="hidden">
+        <p>Thank you. Snooze subscriptions launch in January 2027. This plan is coming soon &mdash; we will notify you through your snooze button when it is available.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="whatif">
   <div class="wrap">
     <p class="kicker">What if</p>
@@ -264,6 +462,156 @@
     <p class="fine">&copy; 2026 Snooze Licensing, Inc. All rights reserved. &ldquo;Snooze&rdquo; and the nine-minute snooze are the heart of everything we do.</p>
   </div>
 </footer>
+<script>
+(function(){
+  var plan = null, period = 'monthly';
+  var prices = {
+    Basic: {monthly: '$0', yearly: '$0'},
+    Plus: {monthly: '$5.99', yearly: '$71.88'},
+    Pro: {monthly: '$12.99', yearly: '$155.88'},
+    Business: {monthly: '$29.99', yearly: '$359.88'}
+  };
+  var periodLabel = {
+    Basic: {monthly: 'free', yearly: 'free'},
+    Plus: {monthly: 'per month', yearly: 'per year, billed annually'},
+    Pro: {monthly: 'per month', yearly: 'per year, billed annually'},
+    Business: {monthly: 'per month, per location', yearly: 'per year, per location, billed annually'}
+  };
+
+  function $(id){ return document.getElementById(id); }
+
+  function updateSummary(){
+    var el = $('plan-summary');
+    if(!plan){
+      el.textContent = 'No plan selected \u2014 choose a plan above.';
+      $('company-req').classList.add('hidden');
+      return;
+    }
+    el.textContent = 'Selected plan: ' + plan + ' \u2014 ' + prices[plan][period] + ' ' + periodLabel[plan][period] + '.';
+    if(plan === 'Business'){ $('company-req').classList.remove('hidden'); }
+    else { $('company-req').classList.add('hidden'); }
+  }
+
+  function setPeriod(p){
+    period = p;
+    $('bill-monthly').classList.toggle('active', p === 'monthly');
+    $('bill-yearly').classList.toggle('active', p === 'yearly');
+    $('bill-monthly').setAttribute('aria-pressed', p === 'monthly' ? 'true' : 'false');
+    $('bill-yearly').setAttribute('aria-pressed', p === 'yearly' ? 'true' : 'false');
+    var amounts = document.querySelectorAll('.price-amount');
+    amounts.forEach(function(a){
+      a.textContent = a.getAttribute('data-' + p);
+    });
+    var tiers = document.querySelectorAll('.tier');
+    tiers.forEach(function(t){
+      var btn = t.querySelector('[data-plan]');
+      var name = btn.getAttribute('data-plan');
+      t.querySelector('.price-period').textContent = periodLabel[name][p];
+    });
+    updateSummary();
+  }
+
+  $('bill-monthly').addEventListener('click', function(){ setPeriod('monthly'); });
+  $('bill-yearly').addEventListener('click', function(){ setPeriod('yearly'); });
+
+  document.querySelectorAll('.tier [data-plan]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      plan = btn.getAttribute('data-plan');
+      updateSummary();
+      $('enroll-card').scrollIntoView({behavior: 'smooth'});
+      $('en-name').focus({preventScroll: true});
+    });
+  });
+
+  function setMsg(id, text, kind){
+    var el = $(id);
+    el.textContent = text;
+    el.className = 'form-msg' + (kind ? ' ' + kind : '');
+  }
+
+  $('enroll-form').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var name = $('en-name').value.trim();
+    var email = $('en-email').value.trim();
+    var phone = $('en-phone').value.trim();
+    var company = $('en-company').value.trim();
+    var title = $('en-title').value.trim();
+    if(!plan){ setMsg('enroll-msg', 'Please choose a plan above first.', 'error'); return; }
+    if(!name){ setMsg('enroll-msg', 'Full name is required.', 'error'); return; }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ setMsg('enroll-msg', 'A valid email address is required.', 'error'); return; }
+    if(!phone){ setMsg('enroll-msg', 'Phone is required.', 'error'); return; }
+    if(!title){ setMsg('enroll-msg', 'Title is required.', 'error'); return; }
+    if(plan === 'Business' && !company){ setMsg('enroll-msg', 'Company is required for the Business plan.', 'error'); return; }
+    setMsg('enroll-msg', 'Submitting your enrollment\u2026', '');
+    fetch('/api/subscribe', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({name: name, email: email, phone: phone, company: company, title: title, plan: plan, billingPeriod: period})
+    }).then(function(r){ return r.json().then(function(j){ return {ok: r.ok, body: j}; }); })
+    .then(function(res){
+      if(!res.ok){ setMsg('enroll-msg', res.body.error || 'Something went wrong. Please try again.', 'error'); return; }
+      $('enroll-form').classList.add('hidden');
+      $('enroll-done').classList.remove('hidden');
+      setMsg('enroll-msg', '', '');
+    }).catch(function(){
+      setMsg('enroll-msg', 'Something went wrong. Please try again.', 'error');
+    });
+  });
+
+  $('optout-open').addEventListener('click', function(ev){
+    ev.preventDefault();
+    $('optout-form-card').classList.remove('hidden');
+    $('optout-form-card').scrollIntoView({behavior: 'smooth'});
+  });
+
+  var filingId = null, filingToken = null;
+
+  $('optout-form').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var deviceType = $('oo-type').value;
+    var deviceName = $('oo-name').value.trim();
+    var brand = $('oo-brand').value.trim();
+    var appName = $('oo-app').value.trim();
+    if(!deviceType){ setMsg('optout-msg', 'Please select a device type.', 'error'); return; }
+    if(!deviceName){ setMsg('optout-msg', 'Device name is required.', 'error'); return; }
+    if(!brand){ setMsg('optout-msg', 'Brand is required.', 'error'); return; }
+    setMsg('optout-msg', 'Saving your filing\u2026', '');
+    fetch('/api/optout', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({action: 'file', deviceType: deviceType, deviceName: deviceName, brand: brand, appName: appName})
+    }).then(function(r){ return r.json().then(function(j){ return {ok: r.ok, body: j}; }); })
+    .then(function(res){
+      if(!res.ok){ setMsg('optout-msg', res.body.error || 'Something went wrong. Please try again.', 'error'); return; }
+      filingId = res.body.filingId;
+      filingToken = res.body.token;
+      $('optout-form').classList.add('hidden');
+      $('optout-contract').classList.remove('hidden');
+    }).catch(function(){
+      setMsg('optout-msg', 'Something went wrong. Please try again.', 'error');
+    });
+  });
+
+  $('optout-agree').addEventListener('click', function(){
+    if(!filingId || !filingToken){ return; }
+    setMsg('optout-contract-msg', 'Filing your opt-out\u2026', '');
+    fetch('/api/optout', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({action: 'accept', filingId: filingId, token: filingToken})
+    }).then(function(r){ return r.json().then(function(j){ return {ok: r.ok, body: j}; }); })
+    .then(function(res){
+      if(!res.ok){ setMsg('optout-contract-msg', res.body.error || 'Something went wrong. Please try again.', 'error'); return; }
+      $('optout-contract').classList.add('hidden');
+      $('optout-done').classList.remove('hidden');
+    }).catch(function(){
+      setMsg('optout-contract-msg', 'Something went wrong. Please try again.', 'error');
+    });
+  });
+
+  updateSummary();
+})();
+</script>
 
 </body>
 </html>
